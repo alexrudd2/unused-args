@@ -1,0 +1,23 @@
+[project]
+name = "unused-args"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "flake8-pyproject>=1.2.4",
+    "flake8-unused-arguments>=0.0.14",
+    "ruff>=0.14.8",
+]
+
+[tool.ruff.lint]
+select = [
+    "ARG", # flake8-unused args
+]
+
+[tool.flake8]
+select = ["U100"]
+extend-exclude = [".venv"]
